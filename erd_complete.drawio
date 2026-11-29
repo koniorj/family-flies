@@ -1,0 +1,223 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Strona-1" id="7bAkfGUx2B_iyR-s9E4_">
+    <mxGraphModel dx="2946" dy="2375" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-1" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="LOT" vertex="1">
+          <mxGeometry height="280" width="170" x="115" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-30" edge="1" parent="tpQGzLycs6-VdAmfb5bC-1" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.006;exitY=0.1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;endFill=0;exitPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-2" value="N : 1">
+          <mxGeometry height="100" relative="1" width="100" x="-0.0024" as="geometry">
+            <mxPoint x="311.98" y="255.60000000000025" as="sourcePoint" />
+            <mxPoint x="170" y="105.99999999999989" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-2" parent="tpQGzLycs6-VdAmfb5bC-1" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_lotu&lt;br&gt;+id_przewoznika&lt;br&gt;+id_samolotu&lt;div&gt;+id_lotniska_poczatkowego&lt;/div&gt;&lt;div&gt;+id_lotniska_docelowego&lt;/div&gt;&lt;div&gt;+numer_lotu&lt;/div&gt;&lt;div&gt;+data_lotu_lokalna&lt;/div&gt;&lt;div&gt;+typ_operacji&lt;/div&gt;&lt;div&gt;+czas_planowy_utc&lt;/div&gt;&lt;div&gt;+czas_rzeczywisty_utc&lt;/div&gt;&lt;div&gt;+szacowany_czas_utc&lt;/div&gt;&lt;div&gt;+status_lotu&lt;/div&gt;&lt;div&gt;+czy_przekierowany&lt;/div&gt;&lt;div&gt;+flaga_wymaga_weryfikacji&lt;/div&gt;" vertex="1">
+          <mxGeometry height="230" width="170" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-4" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="LINIA_LOTNICZA" vertex="1">
+          <mxGeometry height="140" width="160" x="430" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-5" parent="tpQGzLycs6-VdAmfb5bC-4" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_przewoznika&lt;div&gt;+kod_iata&lt;/div&gt;&lt;div&gt;+kod_icao&lt;/div&gt;&lt;div&gt;+nazwa_przewoznika&lt;/div&gt;&lt;div&gt;+kraj_pochodzenia&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-6" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="SAMOLOT" vertex="1">
+          <mxGeometry height="170" width="228" x="380" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-7" parent="tpQGzLycs6-VdAmfb5bC-6" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_samolotu&lt;div&gt;+id_przewoznika_operacyjnego (opcja)&lt;/div&gt;&lt;div&gt;+numer_rejestracyjny&lt;/div&gt;&lt;div&gt;+model&lt;/div&gt;&lt;div&gt;+producent&lt;/div&gt;&lt;div&gt;+data_produkcji&lt;/div&gt;&lt;div&gt;+pojemnosc_pasazerow&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="228" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-8" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="LOTNISKO" vertex="1">
+          <mxGeometry height="160" width="160" x="425" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-9" parent="tpQGzLycs6-VdAmfb5bC-8" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_lotniska&lt;div&gt;+kod_iata&lt;/div&gt;&lt;div&gt;+kod_icao&lt;/div&gt;&lt;div&gt;+nazwa_lotniska&lt;/div&gt;&lt;div&gt;+miasto&lt;/div&gt;&lt;div&gt;+kraj&lt;/div&gt;&lt;div&gt;+strefa_czasowa&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-10" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="OPOZNIENIE" vertex="1">
+          <mxGeometry height="210" width="200" x="120" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-11" parent="tpQGzLycs6-VdAmfb5bC-10" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_opoznienia&lt;div&gt;+id_lotu&lt;/div&gt;&lt;div&gt;+id_przyczyny&lt;/div&gt;&lt;div&gt;+id_lotu_poprzedzajacego (opcja)&lt;/div&gt;&lt;div&gt;+dlugosc_opoznienia_min&lt;/div&gt;&lt;div&gt;+moment_wystapienia_utc&lt;/div&gt;&lt;div&gt;+typ_opoznienia&lt;/div&gt;&lt;div&gt;+czy_powyzej_15min&lt;/div&gt;&lt;div&gt;+czy_krytyczne_powyzej_180min&lt;/div&gt;&lt;div&gt;+kod_przyczyny_zrodlowy&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="200" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-13" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="PRZYCZYNA_OPOZNIENIA" vertex="1">
+          <mxGeometry height="120" width="210" x="470" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-14" parent="tpQGzLycs6-VdAmfb5bC-13" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_przyczyny&lt;div&gt;+kod_iata_delay&lt;/div&gt;&lt;div&gt;+nazwa_przyczyny&lt;/div&gt;&lt;div&gt;+kategoria_opoznienia&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="210" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-15" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="OPERACJA_LOTNISKOWA" vertex="1">
+          <mxGeometry height="170" width="190" x="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-16" parent="tpQGzLycs6-VdAmfb5bC-15" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_operacji&lt;div&gt;+id_lotu&lt;/div&gt;&lt;div&gt;+id_stanowiska&lt;/div&gt;&lt;div&gt;+id_pasa&lt;/div&gt;&lt;div&gt;+faza_lotu&lt;/div&gt;&lt;div&gt;+czas_rozpoczecia_obslugi_utc&lt;/div&gt;&lt;div&gt;+czas_zakonczenia_obslugi_utc&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="190" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-17" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="STANOWISKO_POSTOJOWE" vertex="1">
+          <mxGeometry height="140" width="219" x="395.5" y="-180" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-18" parent="tpQGzLycs6-VdAmfb5bC-17" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_stanowiska&lt;div&gt;+id_lotniska&lt;/div&gt;&lt;div&gt;+numer_stanowiska&lt;/div&gt;&lt;div&gt;+typ_stanowiska&lt;/div&gt;&lt;div&gt;+status_dostepnosci&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="219" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-19" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="PAS_STARTOWY" vertex="1">
+          <mxGeometry height="145" width="160" x="425" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-20" parent="tpQGzLycs6-VdAmfb5bC-19" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_pasa&lt;div&gt;+id_lotniska&lt;/div&gt;&lt;div&gt;+oznaczenie_pasa&lt;/div&gt;&lt;div&gt;+status&lt;/div&gt;&lt;div&gt;+godzina_otwarcia_utc&lt;/div&gt;&lt;div&gt;+godzina_zamkniecia_utc&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-21" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="ZAKLOCENIE_OPERACYJNE" vertex="1">
+          <mxGeometry height="190" width="219" x="765" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-22" parent="tpQGzLycs6-VdAmfb5bC-21" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_zaklocenia&lt;div&gt;+id_lotniska&lt;/div&gt;&lt;div&gt;+id_pasa (opcja)&lt;/div&gt;&lt;div&gt;+id_stanowiska (opcja)&lt;/div&gt;&lt;div&gt;+typ_zaklocenia&lt;/div&gt;&lt;div&gt;+data_rozpoczecia_utc&lt;/div&gt;&lt;div&gt;+data_zakonczenia_utc&lt;/div&gt;&lt;div&gt;+opis&lt;/div&gt;&lt;div&gt;+czy_dotyczy_infrastruktury_naziemnej&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="219" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-23" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="POGODA" vertex="1">
+          <mxGeometry height="220" width="169" x="790" y="554" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-24" parent="tpQGzLycs6-VdAmfb5bC-23" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_pomiaru&lt;div&gt;+id_lotniska&lt;/div&gt;&lt;div&gt;+data_i_godzina_utc&lt;/div&gt;&lt;div&gt;+temperatura&lt;/div&gt;&lt;div&gt;+predkosc_wiatru&lt;/div&gt;&lt;div&gt;+kierunek_wiatru&lt;/div&gt;&lt;div&gt;+widzialnosc&lt;/div&gt;&lt;div&gt;+opady&lt;/div&gt;&lt;div&gt;+mgla&lt;/div&gt;&lt;div&gt;+liczba_zrodel_pomiarowych&lt;/div&gt;&lt;div&gt;+termin_waznosci_utc&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="169" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-25" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="PRZESTRZEN_POWIETRZNA" vertex="1">
+          <mxGeometry height="140" width="290" x="790" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-26" parent="tpQGzLycs6-VdAmfb5bC-25" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+id_zdarzenia&lt;div&gt;+typ_zdarzenia&lt;/div&gt;&lt;div&gt;+obszar&lt;/div&gt;&lt;div&gt;+data_rozpoczecia_utc&lt;/div&gt;&lt;div&gt;+data_zakonczenia_utc&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="290" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-29" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-4" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1.005;entryY=0.125;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryPerimeter=0;endFill=0;" target="tpQGzLycs6-VdAmfb5bC-2" value="N : 1">
+          <mxGeometry height="100" relative="1" width="100" x="-0.0003" as="geometry">
+            <mxPoint x="290" y="470" as="sourcePoint" />
+            <mxPoint x="390" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-31" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-9" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1.002;entryY=0.318;entryDx=0;entryDy=0;endFill=0;entryPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-2" value="N : 1">
+          <mxGeometry height="100" relative="1" width="100" x="-0.1252" as="geometry">
+            <Array as="points">
+              <mxPoint x="330" y="577.5" />
+              <mxPoint x="330" y="397.1" />
+            </Array>
+            <mxPoint x="470" y="263" as="sourcePoint" />
+            <mxPoint x="242" y="263" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-33" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-7" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.996;entryY=0.197;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.002;exitY=0.093;exitDx=0;exitDy=0;exitPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-2" value="N : 1">
+          <mxGeometry height="100" relative="1" width="100" x="0.0131" as="geometry">
+            <mxPoint x="160" y="510" as="sourcePoint" />
+            <mxPoint x="260" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-35" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-14" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1.004;entryY=0.281;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.019;exitY=0.171;exitDx=0;exitDy=0;exitPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-11" value="N : 1">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="270" y="650" as="sourcePoint" />
+            <mxPoint x="370" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-38" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.009;entryY=0.363;entryDx=0;entryDy=0;exitX=-0.006;exitY=0.113;exitDx=0;exitDy=0;exitPerimeter=0;entryPerimeter=0;" value="1 : N">
+          <mxGeometry height="100" relative="1" width="100" x="-0.0492" as="geometry">
+            <Array as="points">
+              <mxPoint x="98.2" y="353" />
+              <mxPoint x="98.2" y="721.1" />
+            </Array>
+            <mxPoint x="112.18000000000002" y="352.99000000000024" as="sourcePoint" />
+            <mxPoint x="119.99999999999999" y="721.0799999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-39" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-2" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.002;entryY=0.22;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.009;exitY=0.127;exitDx=0;exitDy=0;exitPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-16" value="N : 1">
+          <mxGeometry height="100" relative="1" width="100" x="0.2744" as="geometry">
+            <Array as="points">
+              <mxPoint x="116.5" y="343.1" />
+              <mxPoint x="80" y="343.1" />
+              <mxPoint x="80" y="106.4" />
+            </Array>
+            <mxPoint x="20" y="220" as="sourcePoint" />
+            <mxPoint x="120" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-40" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-18" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.333;entryDx=0;entryDy=0;entryPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-16" value="N : 1">
+          <mxGeometry height="100" relative="1" width="100" x="-0.1489" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="-120" />
+              <mxPoint x="360" y="120" />
+            </Array>
+            <mxPoint x="410.5" y="-150" as="sourcePoint" />
+            <mxPoint x="345" y="117.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-41" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-19" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="tpQGzLycs6-VdAmfb5bC-16" value="N : 1">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="390" y="180" as="sourcePoint" />
+            <mxPoint x="490" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-42" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-9" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=1.007;entryY=0.323;entryDx=0;entryDy=0;entryPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-20" value="N : 1">
+          <mxGeometry height="100" relative="1" width="100" x="0.044" as="geometry">
+            <Array as="points">
+              <mxPoint x="585" y="510" />
+              <mxPoint x="680" y="510" />
+              <mxPoint x="680" y="60.7" />
+            </Array>
+            <mxPoint x="659.9999999999999" y="499.9999999999999" as="sourcePoint" />
+            <mxPoint x="678.88" y="114.36" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-43" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-9" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.007;exitY=0.082;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.01;entryY=0.178;entryDx=0;entryDy=0;entryPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-24" value="1 : N">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="690" y="550" as="sourcePoint" />
+            <mxPoint x="786.11" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-46" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=-0.013;entryY=0.142;entryDx=0;entryDy=0;entryPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-11" value="1 : N">
+          <mxGeometry height="100" relative="1" width="100" x="0.1606" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="340" />
+              <mxPoint x="60" y="682.7" />
+            </Array>
+            <mxPoint x="120" y="340" as="sourcePoint" />
+            <mxPoint x="110" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-47" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-5" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.111;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-7" value="1 : N">
+          <mxGeometry height="100" relative="1" width="100" x="0.0443" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="210" />
+              <mxPoint x="630" y="390" />
+            </Array>
+            <mxPoint x="640" y="280" as="sourcePoint" />
+            <mxPoint x="740" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-48" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-20" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1.003;entryY=0.314;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.006;exitY=0.171;exitDx=0;exitDy=0;exitPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-22" value="1 : N">
+          <mxGeometry height="100" relative="1" width="100" x="0.0407" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="46.2" />
+              <mxPoint x="1000" y="444" />
+            </Array>
+            <mxPoint x="830" y="120" as="sourcePoint" />
+            <mxPoint x="930" y="20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-49" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-18" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.998;exitY=0.133;exitDx=0;exitDy=0;exitPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-22" value="1 : N">
+          <mxGeometry height="100" relative="1" width="100" x="0.0839" as="geometry">
+            <Array as="points">
+              <mxPoint x="614.1" y="-120" />
+              <mxPoint x="640" y="-120" />
+              <mxPoint x="640" y="-53.4" />
+              <mxPoint x="1020" y="-53.4" />
+              <mxPoint x="1020" y="454.6" />
+            </Array>
+            <mxPoint x="616.471" y="-99.99999999999989" as="sourcePoint" />
+            <mxPoint x="960" y="454.61" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tpQGzLycs6-VdAmfb5bC-51" edge="1" parent="1" source="tpQGzLycs6-VdAmfb5bC-9" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;endFill=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=-0.008;entryY=0.19;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.006;exitY=0.108;exitDx=0;exitDy=0;exitPerimeter=0;" target="tpQGzLycs6-VdAmfb5bC-22" value="1 : N">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="561.9" />
+              <mxPoint x="730" y="426.6" />
+            </Array>
+            <mxPoint x="650" y="580" as="sourcePoint" />
+            <mxPoint x="750" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
